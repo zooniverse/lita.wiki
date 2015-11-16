@@ -12,9 +12,12 @@ Command                   | Action
 Retorts in Lita are more than just fixed responses. You can add some variety by the use of variables. There are a few that are dynamically changing what they may return:
 
 * `$who` will be replaced with the name of the person who said the message Lita is responding to
-* `$thing` will be replaced with something [Lita has carried](https://github.com/zooniverse/lita/wiki/Inventory) (at some point in time).
-* `$item` will be replaced with something [Lita is *currently* carrying](https://github.com/zooniverse/lita/wiki/Inventory).
-* `$giveitem` will be replaced with something [Lita is currently carrying](https://github.com/zooniverse/lita/wiki/Inventory), *and* afterwards she will no longer be carrying it.
+
+Some variables have an interplay with the [inventory system](https://github.com/zooniverse/lita/wiki/Inventory).
+
+* `$thing` will be replaced with something Lita has carried (at some point in time).
+* `$item` will be replaced with something Lita is **currently** carrying.
+* `$giveitem` will be replaced with something Lita is currently carrying, **and** afterwards she will no longer be carrying it.
 
 There are also a bunch of built-ins that have a hard-coded list of values:
 
