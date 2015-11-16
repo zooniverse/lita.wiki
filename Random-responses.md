@@ -9,12 +9,12 @@ Command                   | Action
 
 # Variables
 
-Retorts in Lita are more than just fixed responses. You can add some variety by the use of variables:
+Retorts in Lita are more than just fixed responses. You can add some variety by the use of variables. There are a few that are dynamically changing what they may return:
 
 * `$who` will be replaced with the name of the person who said the message Lita is responding to
 * `$thing` will be replaced with something [Lita has carried](https://github.com/zooniverse/lita/wiki/Inventory) (at some point in time).
 
-Built-ins:
+There are also a bunch of built-ins that have a hard-coded list of values:
 
 * `$room` will be replaced with the name of a room (e.g. "bedroom" or "study")
 * `$place` will be replaced with a place (e.g. "pub" or "bus station")
