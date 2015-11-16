@@ -8,4 +8,4 @@ Command | Action
 `lita: panoptes lock [REASON]` | Locks the build so that no new versions can be deployed (in case it would break something). Keeps track of who locked it any why.
 `lita: panoptes unlock` | Unlocks the build. Anyone can unlock.
 
-Support for projects other than Panoptes is TODO.
+Support for projects other than Panoptes is TODO. Support for restarts, migrations and other rake tasks too.
