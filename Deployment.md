@@ -7,3 +7,5 @@ Command | Action
 `lita: panoptes deploy` | Marks the new AMI as the to-be running version, and restarts all running instances.
 `lita: panoptes lock [REASON]` | Locks the build so that no new versions can be deployed (in case it would break something). Keeps track of who locked it any why.
 `lita: panoptes unlock` | Unlocks the build. Anyone can unlock.
+
+Support for projects other than Panoptes is TODO.
