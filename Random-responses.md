@@ -13,6 +13,8 @@ Retorts in Lita are more than just fixed responses. You can add some variety by 
 
 * `$who` will be replaced with the name of the person who said the message Lita is responding to
 * `$thing` will be replaced with something [Lita has carried](https://github.com/zooniverse/lita/wiki/Inventory) (at some point in time).
+* `$item` will be replaced with something [Lita is *currently* carrying](https://github.com/zooniverse/lita/wiki/Inventory).
+* `$giveitem` will be replaced with something [Lita is currently carrying](https://github.com/zooniverse/lita/wiki/Inventory), *and* afterwards she will no longer be carrying it.
 
 There are also a bunch of built-ins that have a hard-coded list of values:
 
