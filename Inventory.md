@@ -4,4 +4,4 @@ Command                       | Result
 ------------------------------|-------
 `lita: take this smelly sock` | Lita will now hold on to a smelly sock. She might have dropped something else though.
 `lita: give me something`     | Lita will choose something she has, and give it to you.
-`lita: inventory`             | Lita will let you know what she's carrying.
+`lita: inventory?`            | Lita will let you know what she's carrying.
