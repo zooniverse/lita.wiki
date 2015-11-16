@@ -12,7 +12,7 @@ Command                   | Action
 Retorts in Lita are more than just literal responses. You can add some variety by the use of variables:
 
 * `$who` will be replaced with the name of the person who said the message Lita is responding to
-* `$thing` will be replaced with something Lita is currently carrying.
+* `$thing` will be replaced with something [Lita has carried](https://github.com/zooniverse/lita/wiki/Inventory) (at some point in time).
 
 Built-ins:
 
